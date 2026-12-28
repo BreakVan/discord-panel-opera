@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="336" viewBox="0 0 1200 336">
+  <defs>
+    <linearGradient id="background" x2="1" y2=".5">
+      <stop stop-color="#111223"/><stop offset="1" stop-color="#313778"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#adb4ff" opacity=".3"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="336" rx="26" fill="url(#background)"/>
+  <rect x="620" width="560" height="330" fill="url(#grid)"/>
+  <g font-family="Segoe UI,Arial,sans-serif" fill="#fafaff">
+    <text x="64" y="77" fill="#b9bcff" font-size="18" font-weight="700" letter-spacing="4">OPERA   /   SIDEBAR EXTENSION</text>
+    <text x="60" y="161" font-size="72" font-weight="700" letter-spacing="-3">Discord Panel</text>
+    <text x="64" y="210" font-size="26" fill="#d7d9f9">Keep chats beside your tabs.</text>
+    <text x="64" y="277" font-size="17" font-weight="600" fill="#aeb4ff">10 languages  ·  Adaptive zoom  ·  Manifest V3</text>
+    <g transform="translate(646,41)">
+      <rect width="494" height="258" rx="20" fill="#17181e" stroke="#8089d1"/>
+      <rect x="12" y="12" width="470" height="44" rx="10" fill="#292b37"/>
+      <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAM0SURBVFhHxVdNTxRBEOXMiV9hOPNfevRAIj2iFzHAxRi8EA8aL3jw4MENMfHoCTEqHgTlIwgEL0SFRYyJUQkLmGj37s5Xmdczw87Uzgy76xJf8pLJVPfr6q6amuqenhYhpOoTUg0KqUpCqk0hVUVI7YXEs9qIbBjTx+d3DCHVOSHVtJBKW7amVoixmGPZup/rtQwhVa+QakpI5fAFWiXmRhq9XL8Q2LVlqy0u2CmFVFvQ5OtkwrL1gCVVhYv8K4XU0Bzg66VgId529xePCSdyT8JCzLt47HmMwtGcE5ZUU3zwWRGJmVpc2KrfOiXbh0c1PZiu08KSS7enak32O/dqxoYxl8ea5ycZfR2NUAipHvFBMYdGNK2/98jzAopxeBTQ7heffu779GPfp909n46OG3aMxZyhq816CSem48VR4XKLzKt590S4Xcy9dpv0Eg6gWPXBgUFujDl+s0q+39hZu8BcaHDdhBODcKDEDTEXljvffYw3y4WnUIIDG9wAyhFNdafz3cdwnMBocf3IgU04kFl47j+scy2TaLMvHfqw7XETfdzxjC2ZjDGgxfUjByo9+J1yAzi/mD5+xHNsIozn+Uuadj77J7bynm/ewTY60Zw30OL6oQPay3Vg72tjAQCfXtI+89w5sT194aRslcO0A9Di+gkHskPw+09aJJnR2G05cQKoAxeGw3k4JX4C0OL6oQMmBGqTG0AuAhz/CujZnGvizfGp7NHsXHYOQIvrRw5s5H6GWQ50igIHzGeYWYgODtM58O27T29XXKrV8h2rVgNTO1Cekzio5OaAKUSZpfjKuKaVNZeCoLHgdtkzP5rJuzUqPa7TkxnHEM94hznJ3MDcpVXXvOf6ltRaSB02r1ED2TzI1nTjVpVW1jxy3YCW32V/Tkmurnum+CyuunR9sqgM6/BnFDmAzrfwd2xf03Sx4O8WE2NOGyekdizJOmY0CXzgWVFInW5IIgfQhv+/lgyIQpFZmLrB6DaV3ZTGsGw1cBZOhJqquC2PYdrzLoajrYtJDLTpplNGxmaItsKOr2ZJCKn60bRmFas8xpfTtnddBHY9x1WcX89xZY+u51GFawF/AYv21DcWKtRdAAAAAElFTkSuQmCC" x="23" y="19" width="30" height="30"/>
+      <text x="64" y="41" font-size="19" font-weight="600">Discord</text>
+      <text x="262" y="41" font-size="20" fill="#dddfff">−　 85%　 +　 ↻　 ↗</text>
+      <rect x="22" y="75" width="450" height="49" rx="9" fill="#5865f2"/>
+      <g font-size="18" font-weight="500">
+        <text x="42" y="106">Follow Opera</text>
+        <path d="M430 99l6 6 13-14" stroke="white" fill="none" stroke-width="3"/>
+        <text x="42" y="158">Беларуская</text><text x="42" y="194">Русский</text>
+        <text x="42" y="230">English</text>
+      </g>
+    </g>
+  </g>
+</svg>

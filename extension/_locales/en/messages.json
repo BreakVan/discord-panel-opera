@@ -1,0 +1,8 @@
+{
+  "description": {
+    "message": "Discord in the Opera sidebar with adaptive zoom and quick access to direct messages."
+  },
+  "popup": {
+    "message": "Open in a separate window"
+  }
+}

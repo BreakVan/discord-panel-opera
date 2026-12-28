@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Discord</title>
+  <link rel="stylesheet" href="panel.css">
+  <script defer src="languages.js"></script>
+  <script defer src="i18n.js"></script>
+  <script defer src="panel.js"></script>
+</head>
+<body>
+  <header>
+    <button id="home"><img src="32.png" alt="">Discord</button>
+    <label class="picker">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/>
+        <path d="M3 12h18"/>
+      </svg>
+      <select id="language"></select>
+    </label>
+    <button id="less">−</button>
+    <button id="reset"></button>
+    <button id="more">+</button>
+    <button id="reload">↻</button>
+    <a id="tab" href="https://discord.com/channels/@me" target="_blank" rel="noopener noreferrer">↗</a>
+  </header>
+  <main>
+    <iframe title="Discord" hidden></iframe>
+    <section role="status">
+      <img src="128.png" alt="" width="58">
+      <h1></h1>
+      <p></p>
+      <button id="popup"></button>
+    </section>
+  </main>
+</body>
+</html>

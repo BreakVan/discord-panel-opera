@@ -1,0 +1,8 @@
+{
+  "description": {
+    "message": "Discord dans la barre latérale d’Opera avec zoom automatique et accès rapide aux messages privés."
+  },
+  "popup": {
+    "message": "Ouvrir dans une autre fenêtre"
+  }
+}

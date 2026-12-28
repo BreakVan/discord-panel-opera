@@ -1,0 +1,8 @@
+{
+  "description": {
+    "message": "Discord na pasku bocznym Opery z automatycznym skalowaniem i szybkim dostępem do wiadomości prywatnych."
+  },
+  "popup": {
+    "message": "Otwórz w osobnym oknie"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "description": {
+    "message": "Discord in der Opera-Seitenleiste mit automatischem Zoom und Schnellzugriff auf Direktnachrichten."
+  },
+  "popup": {
+    "message": "In separatem Fenster öffnen"
+  }
+}

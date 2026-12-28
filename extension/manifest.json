@@ -1,0 +1,55 @@
+{
+  "manifest_version": 3,
+  "name": "Panel for Discord",
+  "description": "__MSG_description__",
+  "version": "1.2.0",
+  "icons": {
+    "16": "16.png",
+    "32": "32.png",
+    "48": "48.png",
+    "128": "128.png"
+  },
+  "sidebar_action": {
+    "default_title": "Discord",
+    "default_icon": "32.png",
+    "default_panel": "panel.html"
+  },
+  "action": {
+    "default_title": "Discord · __MSG_popup__",
+    "default_icon": {
+      "16": "16.png",
+      "32": "32.png",
+      "48": "48.png",
+      "128": "128.png"
+    }
+  },
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "permissions": [
+    "declarativeNetRequestWithHostAccess"
+  ],
+  "host_permissions": [
+    "https://discord.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://discord.com/channels/*",
+        "https://discord.com/login*",
+        "https://discord.com/app*"
+      ],
+      "js": [
+        "ready.js"
+      ],
+      "all_frames": true,
+      "run_at": "document_end"
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "default-src 'self'; frame-src https://discord.com; object-src 'none'; base-uri 'none'"
+  },
+  "default_locale": "en",
+  "homepage_url": "https://github.com/BreakVan/discord-panel-opera"
+}
+
