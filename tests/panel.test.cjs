@@ -19,7 +19,7 @@ async function panel(locale, deny = false) {
     add(option) { this.options.push(option); },
     setAttribute(key, value) { this[key] = value; }
   };
-  const ctx = vm.createContext({
+  const ctx = vm.createContext({ URL,
     document: { documentElement: {}, querySelector: element },
     window: { addEventListener(key, fn) { listeners[key] = fn; } },
     Option: class { constructor(text, value) { this.textContent = text; this.value = value; } },
@@ -114,3 +114,4 @@ test('Frame scope, popup and zoom limits', async () => {
     assert.equal(element('#reset').textContent, expected);
   }
 });
+

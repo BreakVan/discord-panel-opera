@@ -36,7 +36,7 @@ function openChats() {
 }
 
 chrome.runtime.onMessage.addListener((message, sender) => {
-  if (sender.id !== chrome.runtime.id || sender.origin !== 'https://discord.com' ||
+  if (sender.id !== chrome.runtime.id || sender.origin !== new URL(home).origin ||
       message.type !== 'panel-document-ready') return;
   clearTimeout(timer);
   get('section').hidden = true;

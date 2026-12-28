@@ -12,6 +12,12 @@
 
 Open your direct messages alongside the page you’re reading. The panel adjusts its zoom as you drag the edge. For a wider view, open Discord in a tab or a separate window.
 
+## Opera Add-ons
+
+**Panel for Discord** · Social · [Opera Add-ons catalog](https://addons.opera.com/en/extensions/)
+
+The store build is being prepared for review. Until Opera publishes it, install from GitHub Releases using the steps below.
+
 ## Install
 
 1. Download the extension ZIP from [Releases](https://github.com/BreakVan/discord-panel-opera/releases/latest) and extract it to a permanent folder.
@@ -58,5 +64,5 @@ Panel strings live in `extension/languages.js`. Manifest descriptions and toolba
 
 ---
 
-Independent project by [BreakVan](https://github.com/BreakVan). Discord and Opera are trademarks of their respective owners. The Discord icon belongs to Discord. This project is unaffiliated with either company.
+Independent project by [BreakVan](https://github.com/BreakVan). Discord and Opera are trademarks of their respective owners. The chat bubble icon is original artwork for this extension. This project is unaffiliated with either company.
 
