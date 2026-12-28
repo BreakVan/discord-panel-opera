@@ -16,7 +16,7 @@ Open your direct messages alongside the page you’re reading. The panel adjusts
 
 **Panel for Discord** · Social · [Opera Add-ons catalog](https://addons.opera.com/en/extensions/)
 
-The store build is being prepared for review. Until Opera publishes it, install from GitHub Releases using the steps below.
+**Awaiting moderation** · Version 1.2.1 was submitted to Opera Add-ons on 28 December 2026. Until the listing is approved, [download the same build from GitHub](https://github.com/BreakVan/discord-panel-opera/releases/tag/v1.2.1) and follow the steps below.
 
 ## Install
 
